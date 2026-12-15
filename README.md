@@ -13,7 +13,7 @@ Obrigado por testar o Eden! Esta página tem só o jogo pra Windows. Não tem c�
 
 ## Atualizações
 
-Quando sair uma versão nova, o Daniel avisa, e você baixa de novo por esta página. A senha continua a mesma, a não ser que ele avise outra. O número da versão aparece embaixo do menu do jogo, e mais pra frente o próprio jogo vai avisar no menu quando tiver versão nova.
+Quando sair uma versão nova, o próprio jogo avisa no menu, com um botão **Baixar a versão nova** que abre esta página. A senha continua a mesma, a não ser que o Daniel avise outra. O número da versão aparece embaixo do menu.
 
 ## O que testar agora
 
